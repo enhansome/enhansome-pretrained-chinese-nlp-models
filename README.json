@@ -40,7 +40,7 @@
             "open_issues": 75,
             "owner": "QwenLM",
             "repo": "Qwen3",
-            "stars": 27778,
+            "stars": 27784,
             "topics": []
           },
           "first_seen": "2026-08-28T21:26:34.065Z"
@@ -61,7 +61,7 @@
             "open_issues": 214,
             "owner": "meta-llama",
             "repo": "llama3",
-            "stars": 29135,
+            "stars": 29128,
             "topics": []
           },
           "first_seen": "2026-08-28T21:26:34.065Z"
@@ -82,7 +82,7 @@
             "open_issues": 8,
             "owner": "InternLM",
             "repo": "InternLM",
-            "stars": 7276,
+            "stars": 7277,
             "topics": [
               "chatbot",
               "chinese",
@@ -120,7 +120,7 @@
             "open_issues": 75,
             "owner": "QwenLM",
             "repo": "Qwen3",
-            "stars": 27778,
+            "stars": 27784,
             "topics": []
           },
           "first_seen": "2026-08-28T21:26:34.065Z"
@@ -141,7 +141,7 @@
             "open_issues": 75,
             "owner": "QwenLM",
             "repo": "Qwen3",
-            "stars": 27778,
+            "stars": 27784,
             "topics": []
           },
           "first_seen": "2026-08-28T21:26:34.065Z"
@@ -210,7 +210,7 @@
             "open_issues": 33,
             "owner": "zai-org",
             "repo": "GLM-4.5",
-            "stars": 4430,
+            "stars": 4429,
             "topics": [
               "agent",
               "glm",
@@ -237,7 +237,7 @@
             "open_issues": 75,
             "owner": "QwenLM",
             "repo": "Qwen3",
-            "stars": 27778,
+            "stars": 27784,
             "topics": []
           },
           "first_seen": "2026-08-28T21:26:34.065Z"
@@ -279,7 +279,7 @@
             "open_issues": 75,
             "owner": "QwenLM",
             "repo": "Qwen3",
-            "stars": 27778,
+            "stars": 27784,
             "topics": []
           },
           "first_seen": "2026-08-28T21:26:34.065Z"
@@ -363,7 +363,7 @@
             "open_issues": 75,
             "owner": "QwenLM",
             "repo": "Qwen3",
-            "stars": 27778,
+            "stars": 27784,
             "topics": []
           },
           "first_seen": "2026-08-28T21:26:34.065Z"
@@ -411,7 +411,7 @@
             "open_issues": 75,
             "owner": "QwenLM",
             "repo": "Qwen3",
-            "stars": 27778,
+            "stars": 27784,
             "topics": []
           },
           "first_seen": "2026-08-28T21:26:34.065Z"
@@ -432,7 +432,7 @@
             "open_issues": 75,
             "owner": "QwenLM",
             "repo": "Qwen3",
-            "stars": 27778,
+            "stars": 27784,
             "topics": []
           },
           "first_seen": "2026-08-28T21:26:34.065Z"
@@ -453,7 +453,7 @@
             "open_issues": 79,
             "owner": "deepseek-ai",
             "repo": "DeepSeek-Coder-V2",
-            "stars": 7043,
+            "stars": 7042,
             "topics": []
           },
           "first_seen": "2026-08-28T21:26:34.065Z"
@@ -474,7 +474,7 @@
             "open_issues": 187,
             "owner": "zai-org",
             "repo": "CodeGeeX",
-            "stars": 8807,
+            "stars": 8804,
             "topics": [
               "code-generation",
               "pretrained-models",
@@ -526,7 +526,7 @@
             "open_issues": 12,
             "owner": "MiniMax-AI",
             "repo": "MiniMax-Music3",
-            "stars": 1053,
+            "stars": 1054,
             "topics": []
           },
           "first_seen": "2026-08-30T15:21:21.866Z"
@@ -547,7 +547,7 @@
             "open_issues": 53,
             "owner": "MiniMax-AI",
             "repo": "MiniMax-H3",
-            "stars": 12323,
+            "stars": 12363,
             "topics": []
           },
           "first_seen": "2026-08-30T15:21:21.866Z"
@@ -568,7 +568,7 @@
             "open_issues": 11,
             "owner": "baidubce",
             "repo": "Qianfan-VL",
-            "stars": 427,
+            "stars": 426,
             "topics": []
           },
           "first_seen": "2026-08-28T21:26:34.065Z"
@@ -595,7 +595,7 @@
             "open_issues": 4,
             "owner": "Tencent-Hunyuan",
             "repo": "Hy4-preview",
-            "stars": 457,
+            "stars": 456,
             "topics": []
           },
           "first_seen": "2026-08-30T15:21:21.866Z"
@@ -616,7 +616,7 @@
             "open_issues": 17,
             "owner": "zai-org",
             "repo": "GLM-5",
-            "stars": 7505,
+            "stars": 7502,
             "topics": [
               "agentic-ai",
               "coding",
@@ -642,7 +642,7 @@
             "open_issues": 17,
             "owner": "zai-org",
             "repo": "GLM-5",
-            "stars": 7505,
+            "stars": 7502,
             "topics": [
               "agentic-ai",
               "coding",
@@ -691,7 +691,7 @@
                 "open_issues": 3,
                 "owner": "Tencent",
                 "repo": "WeMM-Embedding",
-                "stars": 1840,
+                "stars": 1843,
                 "topics": [
                   "embedding-models",
                   "multimodal",
@@ -896,10 +896,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-24T09:43:42Z",
-                "open_issues": 342,
+                "open_issues": 346,
                 "owner": "open-compass",
                 "repo": "opencompass",
-                "stars": 7654,
+                "stars": 7656,
                 "topics": [
                   "benchmark",
                   "evaluation",
@@ -968,7 +968,7 @@
             "open_issues": 22,
             "owner": "esbatmop",
             "repo": "MNBVC",
-            "stars": 4317,
+            "stars": 4318,
             "topics": [
               "chinese",
               "chinese-language",
@@ -1000,10 +1000,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-17T00:19:28Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "thinkwee",
             "repo": "AwesomeOPD",
-            "stars": 887,
+            "stars": 888,
             "topics": [
               "awesome-list",
               "distillation",
@@ -1026,10 +1026,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-09-18T07:16:11Z",
-            "open_issues": 1943,
+            "open_issues": 1944,
             "owner": "ComposioHQ",
             "repo": "awesome-claude-skills",
-            "stars": 80587,
+            "stars": 80723,
             "topics": [
               "agent-skills",
               "ai-agents",
@@ -1064,11 +1064,11 @@
             "id": 969302809,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T18:07:30Z",
-            "open_issues": 1342,
+            "last_commit": "2026-11-30T21:05:50Z",
+            "open_issues": 1375,
             "owner": "hesreallyhim",
             "repo": "awesome-claude-code",
-            "stars": 59046,
+            "stars": 59121,
             "topics": [
               "agent-skills",
               "agentic-code",
@@ -1106,10 +1106,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-11-29T11:41:24Z",
-            "open_issues": 0,
+            "open_issues": 2,
             "owner": "VoltAgent",
             "repo": "awesome-openclaw-skills",
-            "stars": 54045,
+            "stars": 54067,
             "topics": [
               "agent-skills",
               "awesome",
@@ -1140,10 +1140,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-28T09:03:10Z",
-            "open_issues": 24,
+            "open_issues": 27,
             "owner": "kyrolabs",
             "repo": "awesome-agents",
-            "stars": 3023,
+            "stars": 3024,
             "topics": []
           },
           "first_seen": "2026-08-28T21:26:34.065Z"
@@ -1153,7 +1153,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T19:17:29.980Z",
+    "last_updated": "2026-12-01T00:06:55.829Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Pretrained Chinese NLP Models，高质量中文预训练模型&大模型&多模态模型&大语言模型集合",
